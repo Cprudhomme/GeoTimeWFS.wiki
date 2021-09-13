@@ -13,6 +13,13 @@ You will find here below the list of all the functionalities by clicking on a fu
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
 * [Thematic maps](./pages/thematic_maps.md)
+* Temporal Map
+* Metadata management
+  * Metadata Uplift
+  *Metadata Downlift
+  *Metadata catalogue
+  *web service (OGC API Records)
+* Schema storage
 
 ## Vocabulary explanation
 
