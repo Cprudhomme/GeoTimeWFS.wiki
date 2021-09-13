@@ -57,4 +57,4 @@ Here's a short video so that you can have a visual and oral explanation :
 
  [ Thematic maps](https://youtu.be/f58nZVhrcGQ?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG)
 
-[GeoTime](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
+[Home](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
