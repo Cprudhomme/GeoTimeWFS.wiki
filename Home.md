@@ -24,4 +24,6 @@ Below you will find further information about some of the  vocabulary by clickin
    * SPARQL endpoint:
 A SPARQL Endpoint is an access point to an HTTP network that’s capable of receiving and processing SPARQL Protocol requests.
 * [GeoSPARQL](https://www.ogc.org/standards/geosparql)
-* Uplift in this context refers to the transformation of a Geospatial files content into triple RDF 
+* Uplift in this context refers to the transformation of a Geospatial files content into RDF triples.
+* Downlift in this context refers to the transformation of RDF triples into Geospatial file content.
+
