@@ -3,7 +3,7 @@
 
 ## Step1 :
 So once again go to the data management tab , but this time select "GeoJSON Downlift"
-![Geo8](../images/Geo8.jpg)
+![Geo8](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Geo8.jpg)
 
 
 
