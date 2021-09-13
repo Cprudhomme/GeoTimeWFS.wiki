@@ -10,7 +10,7 @@ You will find here below the list of all the functionalities by clicking on a fu
  * Uplift : Transformation of a data file into RDF triples
   * [GeoJSON Uplift ](./pages/geojson_Uplift.md)
 * Downlift
-  * [GeoJSON Downlift ](./pages/geojson_downlift.md)
+  * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
 * [Thematic maps](./pages/thematic_maps.md)
 ## vocabulary explanation
