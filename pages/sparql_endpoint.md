@@ -21,7 +21,7 @@ In the Query box (the one below « Query : ») just enter your query and click o
 
 ## Step 3 :
 You can fully customize your query according to the ontology vocabulary.
-![Geo7]https://github.com/Cprudhomme/GeoTimeWFS/wiki/(images/Geo7.jpg)
+![Geo7](https://github.com/Cprudhomme/GeoTimeWFS/wiki/(images/Geo7.jpg)
 
 Your results will displayed below the query box.
 
