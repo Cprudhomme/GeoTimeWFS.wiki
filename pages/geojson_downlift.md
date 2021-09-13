@@ -14,7 +14,7 @@ So once again go to the data management tab , but this time select "GeoJSON Down
 ## Step2 :
 Now select the URI you want to Downlift
 
-![Geo9](../images/Geo9.jpg)
+![Geo9](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo9.jpg)
 
 And click on the Downlift button.
 
