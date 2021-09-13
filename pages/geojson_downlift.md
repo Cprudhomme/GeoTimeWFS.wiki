@@ -18,9 +18,8 @@ Now select the URI you want to Downlift
 
 And click on the Downlift button.
 
-
-GeoTime Wiki [GeoTime](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
-
 Here's a short video so that you can have a visual and oral explanation :
 
 [Downlift ](https://youtu.be/J-8c6wWu7Bs?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG&t=28)
+
+Home [GeoTime](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
