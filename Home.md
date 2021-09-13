@@ -2,20 +2,26 @@
 
 This document is here to explain how you can use all of GeoTime's different functionalities and explain the specific vocabulary used in this project.
 
-## functionality explanation
+## Fnctionality explanation
 
 You will find here below the list of all the functionalities by clicking on a functionality you will access the detailed guide on how to use it.
 
-### functionalities:
+### Functionalities:
  * Uplift : Transformation of a data file into RDF triples
   * [GeoJSON Uplift ](./pages/geojson_Uplift.md)
 * Downlift
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
 * [Thematic maps](./pages/thematic_maps.md)
-## vocabulary explanation
+
+## Vocabulary explanation
 
 Below you will find further information about some of the  vocabulary by clicking on the keywords
 
 * [GeoJSON ](https://www.ogc.org/standards/eo-geojson)
+* [RDF](https://www.w3.org/RDF/)
 * [SPARQL](https://www.w3.org/TR/sparql11-query/)
+   * SPARQL endpoint:
+A SPARQL Endpoint is an access point to an HTTP network that’s capable of receiving and processing SPARQL Protocol requests.
+* [GeoSPARQL](https://www.ogc.org/standards/geosparql)
+* Uplift in this context refers to the transformation of a Geospatial files content into triple RDF 
