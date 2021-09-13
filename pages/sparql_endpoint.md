@@ -25,7 +25,7 @@ You can fully customize your query according to the ontology vocabulary.
 
 Your results will displayed below the query box.
 
-GeoTime Wiki [GeoTime](../GeoTime_Wiki.md)
+GeoTime Wiki [GeoTime][GeoTime](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
 
 Here's a short video so that you can have a visual and oral explanation :
 
