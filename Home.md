@@ -17,6 +17,5 @@ You will find here below the list of all the functionalities by clicking on a fu
 
 Below you will find further information about some of the  vocabulary by clicking on the keywords
 
-[GeoJSON ](https://www.ogc.org/standards/eo-geojson)
-
-[SPARQL](https://www.w3.org/TR/sparql11-query/)
+* [GeoJSON ](https://www.ogc.org/standards/eo-geojson)
+* [SPARQL](https://www.w3.org/TR/sparql11-query/)
