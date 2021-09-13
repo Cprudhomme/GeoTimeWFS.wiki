@@ -19,7 +19,7 @@ Now select the URI you want to Downlift
 And click on the Downlift button.
 
 
-GeoTime Wiki [GeoTime](../GeoTime_Wiki.md)
+GeoTime Wiki [GeoTime](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
 
 Here's a short video so that you can have a visual and oral explanation :
 
