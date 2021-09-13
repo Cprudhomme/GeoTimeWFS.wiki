@@ -16,9 +16,9 @@ You will find here below the list of all the functionalities by clicking on a fu
 * Temporal Map
 * Metadata management
   * Metadata Uplift
-  *Metadata Downlift
-  *Metadata catalogue
-  *web service (OGC API Records)
+  * Metadata Downlift
+  * Metadata catalogue
+  * web service (OGC API Records)
 * Schema storage
 
 ## Vocabulary explanation
