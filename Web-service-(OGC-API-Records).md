@@ -6,7 +6,7 @@ Thus you have access to the following requests:
 
  There are two possible data return formats which are, XML or JSON.
 
-You can have access to the web service landing page by clicking on "__Metadata__" tab and then click on "--Semantic OGC API Records landing page--"
+You can have access to the web service landing page by clicking on "__Metadata__" tab and then click on "*Semantic OGC API Records landing page*"
 
 You will arrive to the following page:
 
