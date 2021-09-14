@@ -2,7 +2,7 @@
 
 This document is here to explain how you can use all of GeoTime's different functionalities and explain the specific vocabulary used in this project.
 
-## Fnctionality explanation
+## Functionality explanation
 
 You will find here below the list of all the functionalities by clicking on a functionality you will access the detailed guide on how to use it.
 
