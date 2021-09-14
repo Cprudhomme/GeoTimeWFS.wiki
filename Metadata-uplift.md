@@ -17,6 +17,7 @@ Select the file you want and click on the upload button.
 ##Step3
 
 Once you have clicked on upload you'll arrive here:
+
 ![Metadata3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata3.jpg)
 
 as you can see there's a clickable view button this will allow you to view your metadata
