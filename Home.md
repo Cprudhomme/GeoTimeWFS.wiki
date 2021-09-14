@@ -13,11 +13,11 @@ You will find here below the list of all the functionalities by clicking on a fu
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
 * [Thematic maps](./pages/thematic_maps.md)
-* Temporal Map
+* [Temporal Maps](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Temporal-maps)
 * Metadata management
   * [Metadata uplift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-uplift)
-  * Metadata downlift
-  * Metadata catalogue
+  * [Metadata downlift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-downlift)
+  * [Metadata catalogue](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-catalogue)
   * [Web service (OGC API Records)](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Web-service-(OGC-API-Records))
 * Schema storage
 
