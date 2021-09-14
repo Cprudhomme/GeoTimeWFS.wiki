@@ -18,7 +18,7 @@ You will find here below the list of all the functionalities by clicking on a fu
   * [Metadata uplift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-uplift)
   * Metadata downlift
   * Metadata catalogue
-  * Web service (OGC API Records)
+  * [Web service (OGC API Records)](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Web-service-(OGC-API-Records))
 * Schema storage
 
 ## Vocabulary explanation
