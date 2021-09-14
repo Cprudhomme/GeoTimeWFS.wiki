@@ -29,7 +29,7 @@ Now click on "Get the query results"
 
 if you have successfully done steps 1 ,2 and successfully clicked on the forementioned button you wil notice that the map has changed,
 
-![Geo16](../images/Geo16.jpg)
+![Geo16](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo16.jpg)
 
 the map pinpoints all of the location you wished to find with your query , on the bottom part of the page a table will appear it's purpose is to summarize all of criteria you selected in your query.
 
