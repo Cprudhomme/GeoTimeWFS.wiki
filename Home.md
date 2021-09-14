@@ -15,10 +15,10 @@ You will find here below the list of all the functionalities by clicking on a fu
 * [Thematic maps](./pages/thematic_maps.md)
 * Temporal Map
 * Metadata management
-  * Metadata Uplift
-  * Metadata Downlift
+  * Metadata uplift
+  * Metadata downlift
   * Metadata catalogue
-  * web service (OGC API Records)
+  * Web service (OGC API Records)
 * Schema storage
 
 ## Vocabulary explanation
