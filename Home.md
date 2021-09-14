@@ -2,7 +2,7 @@
 
 This document is here to explain how you can use all of GeoTime's different functionalities and explain the specific vocabulary used in this project.
 
-## Fnctionality explanation
+## Functionality explanation
 
 You will find here below the list of all the functionalities by clicking on a functionality you will access the detailed guide on how to use it.
 
@@ -13,12 +13,12 @@ You will find here below the list of all the functionalities by clicking on a fu
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
 * [Thematic maps](./pages/thematic_maps.md)
-* Temporal Map
+* [Temporal Maps](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Temporal-maps)
 * Metadata management
-  * Metadata uplift
-  * Metadata downlift
-  * Metadata catalogue
-  * Web service (OGC API Records)
+  * [Metadata uplift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-uplift)
+  * [Metadata downlift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-downlift)
+  * [Metadata catalogue](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-catalogue)
+  * [Web service (OGC API Records)](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Web-service-(OGC-API-Records))
 * Schema storage
 
 ## Vocabulary explanation
@@ -33,4 +33,5 @@ A SPARQL Endpoint is an access point to an HTTP network that’s capable of rece
 * [GeoSPARQL](https://www.ogc.org/standards/geosparql)
 * Uplift in this context refers to the transformation of a Geospatial files content into RDF triples.
 * Downlift in this context refers to the transformation of RDF triples into Geospatial file content.
-
+* [Web service](https://www.ibm.com/docs/en/cics-ts/5.2?topic=services-what-is-web-service)
+* [API](https://www.ibm.com/cloud/learn/api)
