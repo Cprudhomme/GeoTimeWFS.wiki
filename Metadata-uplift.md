@@ -14,15 +14,11 @@ As you can see there's a select file button just click on it, and you will be re
 
 Select the file you want and click on the upload button.
 
-## Step3
 
-Once you have clicked on upload you'll arrive here:
+Once you have uploaded your metadata it will be added to the metadata catalogue.
 
-![Metadata3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata3.jpg)
+click [here]( https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-visualisation) to know how to visualise your metadata
 
-as you can see there's a clickable view button this will allow you to view your metadata
-
-![Metadata4](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata4.jpg)
 
 
  
