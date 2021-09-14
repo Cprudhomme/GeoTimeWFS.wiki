@@ -16,6 +16,6 @@ The following image shows an example of whats described above.
 
 You can edit all the information in the text areas.
 
-Each described individual can be seen in more detail by clicking on the view button , like the one surrounded in red on the next image.
+Each described individual can be seen in more detail by clicking on the "see" button , like the one surrounded in red on the next image.
 
 ![Metadata6](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata6.jpg)
