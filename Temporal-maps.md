@@ -12,7 +12,9 @@ This map represents the evolution of the specific border in Germany from 1998 to
 
 short [video](https://www.youtube.com/watch?v=wt0Q_hRjQZU) to show you what it looks like, keep your attention focused on the borders in the red rectangle
 
+![Temp2](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Temp2.jpg)
+
 this map was made possible by the information released by BKG.
 
-Click [here](https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/verwaltungsgebiete-historisch-vg-hist.html)to see the original information
+Click [here](https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/verwaltungsgebiete-historisch-vg-hist.html) to see the original information
 
