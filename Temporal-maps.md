@@ -18,3 +18,4 @@ This map was made possible by the information released by BKG.
 
 Click [here](https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/verwaltungsgebiete-historisch-vg-hist.html) to see the original information
 
+[Home](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
