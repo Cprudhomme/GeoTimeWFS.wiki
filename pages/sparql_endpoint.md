@@ -3,7 +3,7 @@
 
 ## Step 1 :
 
-Now we are going to show you how to retrieve information from the ontology , in this first step you will have to locate and click on SPARQL endpoint
+Now we are going to show you how to retrieve information from the ontology , in this first step you will have to locate and click on "SPARQL endpoint"
 ![Geo5](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo5.jpg)
 
 
@@ -13,7 +13,7 @@ Now we are going to show you how to retrieve information from the ontology , in 
 
 ## Step 2 :
 
-After clicking on SPARQL endpoint you will be redirected to the « Enter your query page ».
+After clicking on "SPARQL endpoint" you will be redirected to the « Enter your query page ».
 ![Geo6](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo6.jpg)
 
 In the Query box (the one below « Query : ») just enter your query and click on the submit button.
