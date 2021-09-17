@@ -4,7 +4,7 @@ This document is here to explain how you can use all of GeoTime's different func
 
 ## Functionality explanation
 
-You will find here below the list of all the functionalities by clicking on a functionality you will access the detailed guide on how to use it.
+You will find here below the list of all the functionalities by clicking on a functionality you will access a detailed guide on how to use it.
 
 ### Functionalities:
  * Uplift : Transformation of a data file into RDF triples
