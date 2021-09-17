@@ -1,10 +1,10 @@
 ## Step1
 
-To visualise your metadata click on "Metadata" tab and then click on "Semantic OGC API Records landing page" You will arrive to the following page:
+To visualise your metadata click on "Metadata" tab and then click on "__Semantic OGC API Records landing page__" You will arrive to the following page:
 
 ![Web3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Web3.jpg)
 
-If you look at the image you will see that HTML is surrounded in red , thats were you need to click wich will bring you to this page:
+If you look at the image you will see that "__HTML__" is surrounded in red , thats were you need to click wich will bring you to this page:
 
 ![Metadata3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata3.jpg)
 
@@ -16,7 +16,7 @@ The following image shows an example of what's described above.
 
 You can edit all the information in the text areas.
 
-Each described individual can be seen in more detail by clicking on the "see" button , like the one surrounded in red on the next image.
+Each described individual can be seen in more detail by clicking on the "__see__" button , like the one surrounded in red on the next image.
 
 ![Metadata6](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata6.jpg)
 
