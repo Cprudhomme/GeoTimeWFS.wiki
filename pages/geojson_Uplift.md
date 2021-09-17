@@ -1,7 +1,7 @@
 Here we will show you how to uplift a file
 
 ## Step 1 :
-The first thing you need to do is to locate the data management tab and in that tab select GeoJSON Uplift.
+The first thing you need to do is to locate the data management tab and in that tab and select GeoJSON Uplift.
 ![Geo1](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo1.jpg)
 
 
@@ -16,7 +16,7 @@ After clicking on ‘’GeoJSON Uplift’’ you will be redirected here :
 
 
 
-You then just have to click on "choose the file" and to click on the file you want to integrate, then click on upload to integrate your file.
+You then just have to click on "choose the file" and click on the file you want to integrate, then click on upload to integrate your file.
 ![Geo3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo3.jpg)
 
 
