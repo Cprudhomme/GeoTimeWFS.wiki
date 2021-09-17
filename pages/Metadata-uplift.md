@@ -1,6 +1,6 @@
 ## Step 1
 
-The first thing you will need to do is to select the Metadata catalogue tab then click on Metadata importer
+The first thing you will need to do is to select the "__Metadata catalogue__" tab then click on "__Metadata importer__"
 
 ![Metadata1.jpg](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata1.jpg)
 
