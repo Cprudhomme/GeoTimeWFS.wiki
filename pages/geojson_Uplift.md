@@ -18,7 +18,7 @@ After clicking on ‘’GeoJSON Uplift’’ you will be redirected here :
 
 
 
-You then just have to click on "choose the file" and click on the file you want to integrate, then click on upload to integrate your file.
+You then just have to click on "choose the file" and click on the file you want to integrate, then click on "__upload__" to integrate your file.
 ![Geo3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo3.jpg)
 
 
@@ -28,7 +28,7 @@ You then just have to click on "choose the file" and click on the file you want 
 
 Congratulations you made it !
 
-You now have the possibility of downloading the ontology  to do so just click on "download file".
+You now have the possibility of downloading the ontology  to do so just click on "__download file__".
 
 ![Geo4](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo4.jpg)
 
