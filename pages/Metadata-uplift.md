@@ -12,7 +12,7 @@ You will be redirected to this page:
 
 As you can see there's a select file button just click on it, and you will be redirected to your File explorer.
 
-Select the file you want and click on the upload button.
+Select the file you want and click on the "__upload button__".
 
 
 Once you have uploaded your metadata it will be added to the metadata catalogue.
