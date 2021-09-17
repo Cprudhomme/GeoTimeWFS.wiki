@@ -10,7 +10,7 @@ If you look at the image you will see that HTML is surrounded in red , thats wer
 
 as you can see there's a clickable view button this will allow you to view your metadata in detail.
 
-The following image shows an example of whats described above.
+The following image shows an example of what's described above.
 
 ![Metadata4](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata4.jpg)
 
