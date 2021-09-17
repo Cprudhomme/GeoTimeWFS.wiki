@@ -16,7 +16,7 @@ Now select the URI you want to Downlift
 
 ![Geo9](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo9.jpg)
 
-And click on the Downlift button.
+And click on the "__Downlift button"__.
 
 Here's a short video so that you can have a visual and oral explanation :
 
