@@ -1,7 +1,8 @@
 Here we will show you how to uplift a file
 
 ## Step 1 :
-The first thing you need to do is to locate the data management tab and in that tab and select GeoJSON Uplift.
+The first thing you need to do is to locate the data management tab and in that tab and select "__GeoJSON Uplift__".
+
 ![Geo1](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo1.jpg)
 
 
@@ -12,6 +13,7 @@ The first thing you need to do is to locate the data management tab and in that 
 
 ## Step 2 :
 After clicking on ‘’GeoJSON Uplift’’ you will be redirected here :
+
 ![Geo2](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo2.jpg)
 
 
@@ -23,8 +25,11 @@ You then just have to click on "choose the file" and click on the file you want 
 
 
 ## Step 3 :
+
 Congratulations you made it !
-You now have the possibility of downloading the ontology  to do so just click on ‘Download file.
+
+You now have the possibility of downloading the ontology  to do so just click on "download file".
+
 ![Geo4](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo4.jpg)
 
 
