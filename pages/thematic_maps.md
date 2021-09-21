@@ -1,12 +1,12 @@
 Here you will see how to use our thematic maps functionality
 
-##Step1
+## Step1
 First go on the thematic maps tab and select create thematic maps.
 
 ![Geo10](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo10.jpg)
 
 
-##step3
+## step3
 You will then be redirected to this page:
 
 ![Geo11](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo11.jpg)
@@ -23,7 +23,7 @@ On the top left you will see a toggle button which allows you to choose the numb
 
 ![Geo13](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo13.jpg)
 
-##step3
+## step3
 
 Now click on "Get the query results"
 
@@ -37,7 +37,7 @@ the map pinpoints all of the locations you wished to find with your query , on t
 
 ![Geo17](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo17.jpg)
 
-##step4
+## step4
 
 You can also enrich your ontology by giving your query a name in the "enrich ontology" window.
 
