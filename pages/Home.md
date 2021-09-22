@@ -8,7 +8,7 @@ You will find here below the list of all the functionalities by clicking on the 
 
 ### Functionalities:
  * Uplift : Transformation of a data file into RDF triples
-  * [GeoJSON Uplift ](./pages/geojson_Uplift)
+  * [GeoJSON Uplift ](/Cprudhomme/GeoTimeWFS/wiki/geojson_Uplift)
 * Downlift
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
