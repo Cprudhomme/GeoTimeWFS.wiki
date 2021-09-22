@@ -6,7 +6,7 @@ First, go on the thematic maps tab and select create thematic maps.
 ![Geo10](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo10.jpg)
 
 
-## step2
+## Step2
 You will then be redirected to this page:
 
 ![Geo11](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo11.jpg)
