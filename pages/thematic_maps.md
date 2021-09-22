@@ -11,7 +11,8 @@ You will then be redirected to this page:
 
 ![Geo11](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Geo11.jpg)
 
-So as you can see this page has a lot of features let's go through them, you will find a map on the right and a box for your dynamic queries on the left.
+So as you can see on the image we have put some numbers beside each feature ;
+ you will find a map on the right and a box for your dynamic queries on the left.
  On the top left of the map, you will find a button that will give you a list of different query examples if clicked on.
 On the top left, you will see a toggle button that allows you to choose the number of items you want to appear on the map, keep in mind that the higher the number you choose the slower the process will be.
 
