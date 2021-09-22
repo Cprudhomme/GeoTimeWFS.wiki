@@ -37,7 +37,7 @@ You can also enrich your ontology by giving your query a name in the "enrich ont
 
 Then go to the Thematic maps tab and select Thematic maps.
 
-![Geo19](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo1.jpg)
+![Geo19](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo19.jpg)
 
  Now just select the map that you have already created.
 
