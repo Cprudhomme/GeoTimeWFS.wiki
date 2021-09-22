@@ -4,11 +4,11 @@ This document is here to explain how you can use all of GeoTime's different func
 
 ## Functionality explanation
 
-You will find here below the list of all the functionalities by clicking on a functionality you will access a detailed guide on how to use it.
+You will find here below the list of all the functionalities by clicking on the functionality you will access a detailed guide on how to use it.
 
 ### Functionalities:
  * Uplift : Transformation of a data file into RDF triples
-  * [GeoJSON Uplift ](./pages/geojson_Uplift.md)
+  * [GeoJSON Uplift ](./pages/geojson_Uplift)
 * Downlift
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
 * [SPARQL endpoint](./pages/sparql_endpoint.md)
@@ -17,7 +17,7 @@ You will find here below the list of all the functionalities by clicking on a fu
 * Metadata management
   * [Metadata uplift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-uplift)
   * [Metadata downlift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-downlift)
-  * [Metadata catalogue](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-catalogue)
+  * [Metadata catalogue](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-visualisation)
   * [Web service (OGC API Records)](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Web-service-(OGC-API-Records))
 * Schema storage
 
