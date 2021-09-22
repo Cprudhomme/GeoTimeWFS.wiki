@@ -28,7 +28,7 @@ You can fully customize your query according to the ontology vocabulary.
 
 Your results will displayed below the query box.
 
-[Here's](https://www.youtube.com/watch?v=J-8c6wWu7Bs&list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG)a short video so that you can have a visual and oral explanation 
+[Here's] (https://www.youtube.com/watch?v=J-8c6wWu7Bs&list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG)a short video so that you can have a visual and oral explanation 
 
 
 
