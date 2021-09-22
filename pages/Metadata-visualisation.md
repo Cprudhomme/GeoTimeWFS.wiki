@@ -1,14 +1,14 @@
 ## Step1
 
-To visualise your metadata click on "Metadata" tab and then click on "__Semantic OGC API Records landing page__" You will arrive to the following page:
+To visualise your metadata click on the "Metadata" tab and then click on "__Semantic OGC API Records landing page__" You will arrive at the following page:
 
 ![Web3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Web3.jpg)
 
-If you look at the image you will see that "__HTML__" is surrounded in red , thats were you need to click wich will bring you to this page:
+If you look at the image you will see that "__HTML__" is surrounded in red, that's were you need to click which will bring you to this page:
 
 ![Metadata3](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/Metadata3.jpg)
 
-as you can see there's a clickable view button this will allow you to view your metadata in detail.
+As you can see there's a clickable view button this will allow you to view your metadata in detail.
 
 The following image shows an example of what's described above.
 
