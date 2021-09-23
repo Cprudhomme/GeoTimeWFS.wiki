@@ -1,6 +1,7 @@
 The goal of the "*Schema upload*" functionality is to let you upload your schemas on a server to allow their linking and usage to process the geodata.
+
 __N.B.__
-This functionality is at the moment only implemented for the GitLab server of our partner __BKG__.
+This functionality is at the moment only available for the GitLab server of our partner __BKG__. Its implementation for the overall public is currently in process.
 
 ## Step1
 First, go to the "*Data management*" tab and select "*Schema storage*".
