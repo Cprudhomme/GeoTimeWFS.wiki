@@ -19,7 +19,7 @@ On the top left, you will also find a toggle button that allows you to choose th
 
 The result of the query will be displayed on the map (4 on the image above).
 
-## step3
+## Step3
 
 Now click on "Get the query results"
 
@@ -33,7 +33,7 @@ The map pinpoints all of the locations you wished to find with your query, on th
 
 ![Geo17](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo17.jpg)
 
-## step4
+## Step4
 
 You can also enrich your ontology by giving your query a name in the "enrich ontology" window.
 
