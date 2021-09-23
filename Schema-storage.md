@@ -10,8 +10,8 @@ First, go to the "*Data management*" tab and select "*Schema storage*".
 
 ## Step2
 
-Clicking on "*Schema storage*" will bring you to this page.
-;
+Clicking on "*Schema storage*" will bring you to the page below.
+
 As you can see this page has many features.
 
 Feature number 1 is a feature that lets you select the type of feature you wish to upload.
