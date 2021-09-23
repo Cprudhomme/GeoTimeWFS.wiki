@@ -45,6 +45,7 @@ Then go to the Thematic maps tab and select Thematic maps.
 
  Now just select the map that you have already created.
 
+![Geo20](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo20.jpg)
  
  After all these steps you can admire the result.
 
