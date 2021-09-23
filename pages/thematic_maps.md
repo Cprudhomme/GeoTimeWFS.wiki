@@ -43,7 +43,7 @@ Then go to the Thematic maps tab and select Thematic maps.
 
 ![Geo19](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo19.jpg)
 
- Now just select the data sets that you have already created.
+ Now just select the dataset that you have already created.
 
 ![Geo20](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo20.jpg)
  
