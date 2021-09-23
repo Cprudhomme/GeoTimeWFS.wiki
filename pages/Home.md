@@ -11,8 +11,8 @@ You will find here below the list of all the functionalities by clicking on the 
   * [GeoJSON Uplift ](/Cprudhomme/GeoTimeWFS/wiki/geojson_Uplift)
 * Downlift
   * [GeoJSON Downlift ](https://github.com/Cprudhomme/GeoTimeWFS/wiki/geojson_downlift)
-* [SPARQL endpoint](./pages/sparql_endpoint.md)
-* [Thematic maps](./pages/thematic_maps.md)
+* [SPARQL endpoint](https://github.com/Cprudhomme/GeoTimeWFS/wiki/sparql_endpoint)
+* [Thematic maps](https://github.com/Cprudhomme/GeoTimeWFS/wiki/thematic_maps)
 * [Temporal Maps](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Temporal-maps)
 * Metadata management
   * [Metadata uplift](https://github.com/Cprudhomme/GeoTimeWFS/wiki/Metadata-uplift)
@@ -31,7 +31,7 @@ Below you will find further information about some of the  vocabulary by clickin
    * SPARQL endpoint:
 A SPARQL Endpoint is an access point to an HTTP network that’s capable of receiving and processing SPARQL Protocol requests.
 * [GeoSPARQL](https://www.ogc.org/standards/geosparql)
-* Uplift in this context refers to the transformation of a Geospatial files content into RDF triples.
-* Downlift in this context refers to the transformation of RDF triples into Geospatial file content.
+* Uplift in this context refers to the transformation of a file content into RDF triples.
+* Downlift in this context refers to the transformation of RDF triples into a file content.
 * [Web service](https://www.ibm.com/docs/en/cics-ts/5.2?topic=services-what-is-web-service)
 * [API](https://www.ibm.com/cloud/learn/api)
