@@ -18,7 +18,7 @@ Now select the URI you want to Downlift
 
 And click on the "__Downlift button"__.
 
-[Here](https://youtu.be/J-8c6wWu7Bs?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG&t=28)'s a short video so that you can have a visual and oral explanation :
+[Here's](https://youtu.be/J-8c6wWu7Bs?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG&t=28) a short video so that you can have a visual and oral explanation :
 
 
 
