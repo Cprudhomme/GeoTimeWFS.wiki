@@ -50,6 +50,6 @@ Then go to the Thematic maps tab and select Thematic maps.
 
  ![Geo21](https://github.com/Cprudhomme/GeoTimeWFS/wiki//images/Geo21.jpg)
 
-[Here's] (https://youtu.be/f58nZVhrcGQ?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG)a short video so that you can have a visual and oral explanation :
+[Here's](https://youtu.be/f58nZVhrcGQ?list=PL3We9TPZ7wgL_idQDAoR3vvYemEmzh0jG) a short video so that you can have a visual and oral explanation :
 
 [Home](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
