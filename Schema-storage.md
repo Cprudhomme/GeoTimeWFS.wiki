@@ -29,3 +29,5 @@ Feature number 4 is the schema upload this is where you choose the file that you
 You have here in the image below an example of what the result should be.
 
 ![schema03](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/schema03.jpg)
+
+[Home](https://github.com/Cprudhomme/GeoTimeWFS/wiki)
