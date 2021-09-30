@@ -12,19 +12,19 @@ First, go to the "*Data management*" tab and select "*Schema storage*".
 
 Clicking on "*Schema storage*" will bring you to the page below.
 
-As you can see this page has many features.
+To upload your schema for storage, you will need to specify the following information:
 
-Feature number 1 is a feature that lets you select the type of feature you wish to upload.
+- specify the type of schema to upload by selecting XSD or Mapping schema (number 1 in Figure below).
 
-Feature number 2 lets you select the dataset and distribution of your schema.
+- specify the dataset and distribution of your schema by selecting them in the combobox (number 2 in Figure below).
 
-Feature number 3 is where you can type in your Git login info.
+- specify your Git login and password by entering them (number 3 in Figure below).
 
-Feature number 4 is the schema upload this is where you choose the file that you want to upload.
+- specify the schema to upload by choosing the file that you want to upload (number 4 in Figure below).
  
 ![schema02](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/schema02.jpg)
 
-##Step3
+## Step3
 
 You have here in the image below an example of what the result should be.
 
