@@ -20,11 +20,11 @@ To upload your schema for storage, you will need to specify the following inform
 
 - specify your Git login and password by entering them (number 3 in Figure below).
 
-- specify the schema to upload by choosing the file that you want to upload and then, clicking on the upload button (number 4 in Figure below).
+- specify the schema to upload by choosing the file that you want to upload (number 4 in Figure below).
+
+Finally, click on the upload button (in number 4 of Figure below).
  
 ![schema02](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images/schema02.jpg)
-
-## Step3
 
 You have here in the image below an example of what the result should be.
 
