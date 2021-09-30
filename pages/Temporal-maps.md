@@ -1,4 +1,4 @@
-An example of a temporal map has been created from the uplift of metadata and data from the [historical administrative areas of Germany](https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/verwaltungsgebiete-historisch-vg-hist.html). 
+An example of a temporal map has been created from the uplift of metadata and data from the [historical administrative areas of Germany](https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/verwaltungsgebiete-historisch-vg-hist.html).
 
 To see this example, go to thematic map tab and select "__spatio temporal data example__" as shown on figure below.
 
@@ -6,7 +6,7 @@ To see this example, go to thematic map tab and select "__spatio temporal data e
 
 You will arrive at the page illustrated below:
 
-![Temp1](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images//Temp1.jpg)
+![page](https://github.com/Cprudhomme/GeoTimeWFS/wiki/images//temporal-map_page.png)
 
 On this page, you will find a map and a slider.
 The map shows the evolution of borders in Germany from 1998 to 2000. To view this evolution just drag the "__slider__" below the map.
